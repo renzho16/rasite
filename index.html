@@ -10,7 +10,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono&family=Share+Tech+Mono&family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="stylesheet" href="css/styles.css?v=5">
+<style>/* Sin contornos de foco/clic (blanco y azul del navegador) en los botones: refuerzo dentro del propio HTML */
+html{-webkit-tap-highlight-color:transparent}
+#scene{-webkit-user-select:none;user-select:none}
+[data-go],[data-go]:focus,[data-go]:focus-visible,#scene a,#scene a:focus,#scene a:focus-visible,button,button:focus,button:focus-visible{outline:none!important}</style>
 </head>
 <body data-view="home">
 
@@ -86,7 +90,7 @@
   <button class="step r" id="ln">NEXT</button>
 </div>
 
-<script src="js/config.js?v=4"></script>
-<script src="js/app.js?v=4"></script>
+<script src="js/config.js?v=5"></script>
+<script src="js/app.js?v=5"></script>
 </body>
 </html>
