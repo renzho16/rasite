@@ -28,3 +28,8 @@ window.SITE={
 (()=>{for(let i=1;i<=4;i++){const s=document.createElement('script');s.src=`js/title-img-${i}.js`;s.async=false;
   if(i==4)s.onload=()=>document.querySelector('#title image').setAttribute('href','data:image/webp;base64,'+window.TI);
   document.head.append(s)}})();
+
+// Ojo de la página AXIOM: WebP (escala de grises) en base64 repartido en 2 archivos de texto js/axiom-eye-N.js.
+(()=>{for(let i=1;i<=2;i++){const s=document.createElement('script');s.src=`js/axiom-eye-${i}.js?v=6`;s.async=false;
+  if(i==2)s.onload=()=>document.getElementById('axeye').setAttribute('href','data:image/webp;base64,'+window.AE);
+  document.head.append(s)}})();
